@@ -7,12 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{{ page.title }} | Atessa | Afrooz Areffard</title>
 <meta name="description" content="{{ page.summary }}">
-<link rel="alternate" hreflang="fa" href="{{ page.url | relative_url }}">
-<link rel="alternate" hreflang="en" href="{{ page.url | relative_url }}">
-<link rel="alternate" hreflang="x-default" href="{{ page.url | relative_url }}">
+<link rel="alternate" hreflang="fa" href="{{ page.url | remove_first: '/en' }}">
+<link rel="alternate" hreflang="en" href="{{ page.url }}">
+<link rel="alternate" hreflang="x-default" href="{{ page.url | remove_first: '/en' }}">
 <meta property="og:title" content="{{ page.title }}">
 <meta property="og:description" content="{{ page.summary }}">
-<meta property="og:image" content="/assets/img/cover.jpg">
+<meta property="og:image" content="https://atessa-writer.github.io/assets/img/cover.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital@0;1&family=Noto+Naskh+Arabic:wght@400;500;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
