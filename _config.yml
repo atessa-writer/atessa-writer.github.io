@@ -1,0 +1,22 @@
+# GitHub Pages builds this site with Jekyll.
+# Static pages are plain HTML; the Notes section (one entry per Instagram post)
+# lives in _notes (Persian) and _notes_en (English): add one Markdown file per post.
+title: Atessa
+lang: fa
+markdown: kramdown
+collections:
+  notes:
+    output: true
+    permalink: /notes/:name/
+  notes_en:
+    output: true
+    permalink: /en/notes/:name/
+defaults:
+  - scope: { path: "", type: notes }
+    values: { layout: note-fa }
+  - scope: { path: "", type: notes_en }
+    values: { layout: note-en }
+exclude:
+  - elegy-section-snippet.html
+  - README.md
+  - NOTES-HOWTO.md

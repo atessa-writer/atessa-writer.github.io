@@ -1,0 +1,83 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notes | Atessa | Afrooz Areffard</title>
+<meta name="description" content="Atessa&rsquo;s notes on myths and plants, alongside her Instagram posts.">
+<link rel="alternate" hreflang="fa" href="../notes.html">
+<link rel="alternate" hreflang="en" href="notes.html">
+<link rel="alternate" hreflang="x-default" href="../notes.html">
+<meta property="og:title" content="Notes">
+<meta property="og:description" content="Atessa&rsquo;s notes on myths and plants, alongside her Instagram posts.">
+<meta property="og:image" content="../assets/img/cover.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital@0;1&family=Noto+Naskh+Arabic:wght@400;500;600&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/warm.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="nav-inner">
+    <a class="brand" href="index.html"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 29V14" stroke="#6F8F5E" stroke-width="1.8" stroke-linecap="round"/><path d="M16 18c-5 0-8-3-8-8 5 0 8 3 8 8Z" fill="#6F8F5E"/><circle cx="16" cy="9" r="5.5" fill="#D9603B"/><circle cx="16" cy="9" r="2.2" fill="#F4C76B"/></svg><span>Atessa<small>Afrooz Areffard</small></span></a>
+    <div class="nav-end">
+      <nav class="links" id="navLinks"><a href="index.html">Home</a><a href="book.html">The Book</a><a href="myths.html">Myths</a><a href="notes.html" aria-current="page">Notes</a><a href="poems.html">Poems</a></nav>
+      <a class="lang-switch" href="../notes.html" lang="fa" hreflang="fa">فارسی</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-controls="navLinks" aria-expanded="false">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="wrap"><span class="eyebrow sage">Notes</span><h1>Notes</h1><p class="lede">Each of Atessa&rsquo;s Instagram posts, here with its sources and a fuller text; newest first.</p></div>
+  </section>
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
+      <div class="notes-grid">
+      {% assign items = site.notes_en | sort: 'date' | reverse %}
+      {% for n in items %}
+        <a class="ncard reveal" href="{{ n.url | relative_url }}">
+          {% if n.image %}<div class="img"><img src="{{ '/assets/img/' | append: n.image | relative_url }}" alt="{{ n.image_alt }}" loading="lazy"></div>
+          {% else %}<div class="img type"><span>{{ n.tile }}</span></div>{% endif %}
+          <div class="body">
+            <time datetime="{{ n.date | date: '%Y-%m-%d' }}">{{ n.date_label }}</time>
+            <h3>{{ n.title }}</h3>
+            <p>{{ n.summary }}</p>
+            <span class="more">Read</span>
+          </div>
+        </a>
+      {% endfor %}
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site" id="contact">
+  <div class="wrap foot-grid">
+    <div>
+      <div class="foot-brand">Atessa</div>
+      <p>Afrooz Areffard, writer and independent researcher in comparative mythology; Leicester, UK.</p>
+      <p><a href="mailto:a.areffard2737@gmail.com">Write for review copies, talks or research correspondence</a></p>
+    </div>
+    <div><h3>Sections</h3><ul><li><a href="book.html">The Book</a></li><li><a href="myths.html">Myths</a></li><li><a href="notes.html">Notes</a></li><li><a href="poems.html">Poems</a></li></ul></div>
+    <div>
+      <h3>Follow</h3>
+      <ul>
+        <li><a href="https://instagram.com/afrooz.writer" target="_blank" rel="noopener">Instagram <span dir="ltr">@afrooz.writer</span></a></li>
+        <li><a href="https://tiktok.com/@atessa_afrooz" target="_blank" rel="noopener">TikTok <span dir="ltr">@atessa_afrooz</span></a></li>
+        <li><a href="https://amzn.eu/d/0h82q5qM" target="_blank" rel="noopener">Amazon</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copy">© <span id="yr"></span> Afrooz Areffard · Atessa</div>
+</footer>
+
+<script src="../assets/js/site.js"></script>
+</body>
+</html>
