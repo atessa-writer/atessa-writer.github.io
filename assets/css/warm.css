@@ -215,3 +215,4 @@ html[lang="en"] .lang-switch{ font-family:var(--fa-head); }
 .research-card{ background:var(--card); border-radius:var(--radius); box-shadow:var(--shadow); padding:34px clamp(22px,4vw,40px); max-width:760px; }
 .nl-page{ max-width:640px; margin:0 auto; background:var(--card); border-radius:var(--radius); box-shadow:var(--shadow); padding:44px clamp(22px,5vw,48px); text-align:center; }
 .nl-page .nl-form{ justify-content:center; }
+.soon-cover{ width:150px; border-radius:4px; box-shadow:0 18px 30px -14px rgba(59,36,32,.55); }
